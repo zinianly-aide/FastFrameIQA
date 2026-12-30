@@ -2,6 +2,11 @@
 
 用 CPU 快速检查截图、相机照片和视频帧。输入一帧就能返回 0–100 分、等级、中文原因、各分项以及原始指标。无需模型、GPU、联网或参考图。适合在 OCR、视觉模型或录制之前记录质量变化。
 
+## 方法论与研究来源
+
+- [图像启发式检测器最佳实践](docs/methodology.md)：需求表达、最小算子词典、模型升级边界、Agent 搜索 SOP 与可复制提示词。
+- [信息源、研究脉络与证据边界](docs/research-sources.md)：刘小排文章的线索、Weng/PySR/FunSearch 等原始研究、案例核对与 IQA 基础。
+
 ## 快速开始
 
 建议 Python 3.11。已装 NumPy 和 OpenCV 的环境可以直接运行。服务器也可用 opencv-python-headless 代替 opencv-python，选择一种即可。
