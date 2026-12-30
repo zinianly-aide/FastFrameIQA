@@ -1,0 +1,206 @@
+{
+  "limits": {
+    "recall": 0.95,
+    "fpr": 0.01,
+    "coverage": 0.55
+  },
+  "detectors": {
+    "blockiness": {
+      "candidates": 267,
+      "shortlisted": 40,
+      "enabled": true,
+      "selected": {
+        "name": "blockiness",
+        "terms": [
+          {
+            "feature": "block_excess",
+            "threshold": 2.820376341036445
+          }
+        ],
+        "margin": 0.1,
+        "enabled": true
+      },
+      "train": {
+        "tp": 48,
+        "fp": 0,
+        "tn": 144,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "positives": 48,
+        "negatives": 144,
+        "positive_groups": 24,
+        "negative_groups": 24,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "precision": 1.0,
+        "coverage": 1.0
+      },
+      "dev": {
+        "tp": 48,
+        "fp": 0,
+        "tn": 144,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "positives": 48,
+        "negatives": 144,
+        "positive_groups": 24,
+        "negative_groups": 24,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "precision": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "stripes": {
+      "candidates": 484,
+      "shortlisted": 40,
+      "enabled": true,
+      "selected": {
+        "name": "stripes",
+        "terms": [
+          {
+            "feature": "stripe_evidence",
+            "threshold": 1.6592646138671927
+          }
+        ],
+        "margin": 0.1,
+        "enabled": true
+      },
+      "train": {
+        "tp": 48,
+        "fp": 0,
+        "tn": 144,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "positives": 48,
+        "negatives": 144,
+        "positive_groups": 24,
+        "negative_groups": 24,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "precision": 1.0,
+        "coverage": 1.0
+      },
+      "dev": {
+        "tp": 48,
+        "fp": 0,
+        "tn": 144,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 0,
+        "positives": 48,
+        "negatives": 144,
+        "positive_groups": 24,
+        "negative_groups": 24,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "precision": 1.0,
+        "coverage": 1.0
+      }
+    },
+    "flicker": {
+      "candidates": 149,
+      "shortlisted": 40,
+      "enabled": true,
+      "selected": {
+        "name": "flicker",
+        "terms": [
+          {
+            "feature": "flicker_evidence",
+            "threshold": 9.38083151964686
+          }
+        ],
+        "margin": 0.1,
+        "enabled": true
+      },
+      "train": {
+        "tp": 24,
+        "fp": 0,
+        "tn": 120,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 48,
+        "positives": 24,
+        "negatives": 168,
+        "positive_groups": 24,
+        "negative_groups": 24,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "precision": 1.0,
+        "coverage": 0.75
+      },
+      "dev": {
+        "tp": 24,
+        "fp": 0,
+        "tn": 120,
+        "fn": 0,
+        "unknown_positive": 0,
+        "unknown_negative": 48,
+        "positives": 24,
+        "negatives": 168,
+        "positive_groups": 24,
+        "negative_groups": 24,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "precision": 1.0,
+        "coverage": 0.75
+      }
+    }
+  },
+  "development_groups": [
+    "synthetic-10000",
+    "synthetic-10001",
+    "synthetic-10002",
+    "synthetic-10003",
+    "synthetic-10004",
+    "synthetic-10005",
+    "synthetic-10006",
+    "synthetic-10007",
+    "synthetic-10008",
+    "synthetic-10009",
+    "synthetic-10010",
+    "synthetic-10011",
+    "synthetic-10012",
+    "synthetic-10013",
+    "synthetic-10014",
+    "synthetic-10015",
+    "synthetic-10016",
+    "synthetic-10017",
+    "synthetic-10018",
+    "synthetic-10019",
+    "synthetic-10020",
+    "synthetic-10021",
+    "synthetic-10022",
+    "synthetic-10023",
+    "synthetic-20000",
+    "synthetic-20001",
+    "synthetic-20002",
+    "synthetic-20003",
+    "synthetic-20004",
+    "synthetic-20005",
+    "synthetic-20006",
+    "synthetic-20007",
+    "synthetic-20008",
+    "synthetic-20009",
+    "synthetic-20010",
+    "synthetic-20011",
+    "synthetic-20012",
+    "synthetic-20013",
+    "synthetic-20014",
+    "synthetic-20015",
+    "synthetic-20016",
+    "synthetic-20017",
+    "synthetic-20018",
+    "synthetic-20019",
+    "synthetic-20020",
+    "synthetic-20021",
+    "synthetic-20022",
+    "synthetic-20023"
+  ],
+  "train_sha256": "b02e45da0c2fb1b6da9b4884aff245c0cb674875783867bfeea299c6191b73ec",
+  "dev_sha256": "a0456431f99d339e61ab08369ce26f27f0bde98f19c99e5ef354986e821e7bef",
+  "rules_sha256": "6d868d7ac3716d3f95b05ceb39fd0f1e1b86d5a709f99991e6024766a30b629d"
+}

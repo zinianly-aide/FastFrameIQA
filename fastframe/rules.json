@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "rules": [
+    {
+      "name": "blockiness",
+      "terms": [
+        {
+          "feature": "block_excess",
+          "threshold": 2.820376341036445
+        }
+      ],
+      "margin": 0.1,
+      "enabled": true
+    },
+    {
+      "name": "stripes",
+      "terms": [
+        {
+          "feature": "stripe_evidence",
+          "threshold": 1.6592646138671927
+        }
+      ],
+      "margin": 0.1,
+      "enabled": true
+    },
+    {
+      "name": "flicker",
+      "terms": [
+        {
+          "feature": "flicker_evidence",
+          "threshold": 9.38083151964686
+        }
+      ],
+      "margin": 0.1,
+      "enabled": true
+    }
+  ]
+}

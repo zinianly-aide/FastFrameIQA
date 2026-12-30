@@ -1,0 +1,54 @@
+{
+  "rules_sha256": "6d868d7ac3716d3f95b05ceb39fd0f1e1b86d5a709f99991e6024766a30b629d",
+  "test_sha256": "2991e7ed94e4497f0bdde6afa4b158add5be169058757f39e418627073a4d072",
+  "detectors": {
+    "blockiness": {
+      "tp": 48,
+      "fp": 0,
+      "tn": 144,
+      "fn": 0,
+      "unknown_positive": 0,
+      "unknown_negative": 0,
+      "positives": 48,
+      "negatives": 144,
+      "positive_groups": 24,
+      "negative_groups": 24,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "precision": 1.0,
+      "coverage": 1.0
+    },
+    "stripes": {
+      "tp": 48,
+      "fp": 0,
+      "tn": 144,
+      "fn": 0,
+      "unknown_positive": 0,
+      "unknown_negative": 0,
+      "positives": 48,
+      "negatives": 144,
+      "positive_groups": 24,
+      "negative_groups": 24,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "precision": 1.0,
+      "coverage": 1.0
+    },
+    "flicker": {
+      "tp": 24,
+      "fp": 0,
+      "tn": 120,
+      "fn": 0,
+      "unknown_positive": 0,
+      "unknown_negative": 48,
+      "positives": 24,
+      "negatives": 168,
+      "positive_groups": 24,
+      "negative_groups": 24,
+      "recall": 1.0,
+      "false_positive_rate": 0.0,
+      "precision": 1.0,
+      "coverage": 0.75
+    }
+  }
+}
