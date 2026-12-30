@@ -1,0 +1,1016 @@
+[
+  {
+    "source": "checker",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 150.0,
+    "stripe_evidence": 0.0,
+    "exact_reference_route": "accept",
+    "reference_explained": [
+      "blockiness"
+    ]
+  },
+  {
+    "source": "checker",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 150.0,
+    "stripe_evidence": 0.0,
+    "exact_reference_route": "accept",
+    "reference_explained": [
+      "blockiness"
+    ]
+  },
+  {
+    "source": "checker",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 1.0,
+      "peak": 1.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.0
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 152.0,
+    "stripe_evidence": 0.0,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "checker",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 5.0,
+      "peak": 7.0,
+      "changed16": 0.0,
+      "max_tile_mae": 5.0
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 140.0,
+    "stripe_evidence": 0.0,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "checker",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.5,
+      "peak": 1.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.5
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 149.0,
+    "stripe_evidence": 0.0,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "checker",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 0.5,
+      "peak": 1.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.5
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 149.0,
+    "stripe_evidence": 0.0,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "checker",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 19.082794189453125,
+      "peak": 69.0,
+      "changed16": 0.5339762369791666,
+      "max_tile_mae": 19.50390625
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 93.5625,
+    "stripe_evidence": 0.14601233310010167,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.0,
+    "stripe_evidence": 11.938322625412646,
+    "exact_reference_route": "accept",
+    "reference_explained": [
+      "stripes"
+    ]
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 0.22135416666666666,
+      "peak": 1.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.3125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.0,
+    "stripe_evidence": 11.859939256854792,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 1.5963541666666667,
+      "peak": 4.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.84375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.0,
+    "stripe_evidence": 12.078192309061995,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 6.354166666666667,
+      "peak": 23.0,
+      "changed16": 0.057291666666666664,
+      "max_tile_mae": 6.75
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.0,
+    "stripe_evidence": 11.000414972597616,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.23234049479166666,
+      "peak": 2.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.3125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.010416666666666666,
+    "stripe_evidence": 11.851516441930475,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 1.2753804524739583,
+      "peak": 6.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.658203125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.0341796875,
+    "stripe_evidence": 11.544981231323952,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "stripe-pattern",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 6.940236409505208,
+      "peak": 22.0,
+      "changed16": 0.039215087890625,
+      "max_tile_mae": 9.4140625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "fail"
+    },
+    "block_excess": 0.8748697916666667,
+    "stripe_evidence": 8.614106000731715,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.6298828125,
+    "stripe_evidence": 0.11774309604776032,
+    "exact_reference_route": "accept",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 0.329864501953125,
+      "peak": 15.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.5703125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.6582031249999996,
+    "stripe_evidence": 0.11220332182360239,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 2.137115478515625,
+      "peak": 101.0,
+      "changed16": 0.02044677734375,
+      "max_tile_mae": 7.474609375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.5930989583333335,
+    "stripe_evidence": 0.17913710131773852,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 7.041239420572917,
+      "peak": 153.0,
+      "changed16": 0.058929443359375,
+      "max_tile_mae": 20.0419921875
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 2.1985677083333335,
+    "stripe_evidence": 0.21593141783134878,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.19374593098958334,
+      "peak": 9.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.9482421875
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.62109375,
+    "stripe_evidence": 0.1189398515592419,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 0.7794189453125,
+      "peak": 39.0,
+      "changed16": 0.0008951822916666666,
+      "max_tile_mae": 2.822265625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.4602864583333335,
+    "stripe_evidence": 0.12329886597343528,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "screen",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 4.172505696614583,
+      "peak": 155.0,
+      "changed16": 0.036407470703125,
+      "max_tile_mae": 12.2119140625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.822456089317376,
+    "stripe_evidence": 0.10080294526421366,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.35611979166666696,
+    "stripe_evidence": 0.04123850897235217,
+    "exact_reference_route": "accept",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 2.372833251953125,
+      "peak": 16.0,
+      "changed16": 1.0172526041666666e-05,
+      "max_tile_mae": 3.09375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.681640625,
+    "stripe_evidence": 0.04116112507286778,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 5.125244140625,
+      "peak": 62.0,
+      "changed16": 0.03302001953125,
+      "max_tile_mae": 10.91015625
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 3.48193359375,
+    "stripe_evidence": 0.04569761466160533,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 9.26678466796875,
+      "peak": 103.0,
+      "changed16": 0.16396077473958334,
+      "max_tile_mae": 20.671875
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 8.406575520833334,
+    "stripe_evidence": 0.08835802554039295,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 1.003631591796875,
+      "peak": 5.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.0654296875
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.423828125,
+    "stripe_evidence": 0.039156838145156796,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 4.234263102213542,
+      "peak": 32.0,
+      "changed16": 0.007080078125,
+      "max_tile_mae": 5.0673828125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.5809980751811601,
+    "stripe_evidence": 0.05075662642032422,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-0",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 8.108744303385416,
+      "peak": 101.0,
+      "changed16": 0.12229410807291667,
+      "max_tile_mae": 21.0361328125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 1.241644090221774,
+    "stripe_evidence": 0.09804562695708986,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.5213569972826093,
+    "stripe_evidence": 0.10692496921026909,
+    "exact_reference_route": "accept",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 1.8682759602864583,
+      "peak": 16.0,
+      "changed16": 3.0517578125e-05,
+      "max_tile_mae": 3.05859375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.740234375,
+    "stripe_evidence": 0.10166643193124653,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 5.593424479166667,
+      "peak": 92.0,
+      "changed16": 0.080535888671875,
+      "max_tile_mae": 16.814453125
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 3.715299479166667,
+    "stripe_evidence": 0.0985626801349309,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 11.693918863932291,
+      "peak": 162.0,
+      "changed16": 0.23649088541666666,
+      "max_tile_mae": 30.6552734375
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 11.2880859375,
+    "stripe_evidence": 0.06823777542044876,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.893463134765625,
+      "peak": 8.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.083984375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.3528645833333339,
+    "stripe_evidence": 0.10461486120799905,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 3.2785237630208335,
+      "peak": 36.0,
+      "changed16": 0.00494384765625,
+      "max_tile_mae": 5.123046875
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.7828776041666661,
+    "stripe_evidence": 0.10156484537200852,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-3",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 10.41302490234375,
+      "peak": 145.0,
+      "changed16": 0.20826212565104166,
+      "max_tile_mae": 27.3916015625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 1.7648437499999998,
+    "stripe_evidence": 0.05751204732723388,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.2520521965579716,
+    "stripe_evidence": 0.0821727749174661,
+    "exact_reference_route": "accept",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 1.228790283203125,
+      "peak": 13.0,
+      "changed16": 0.0,
+      "max_tile_mae": 2.5615234375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.655924479166667,
+    "stripe_evidence": 0.08421948485727267,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 3.125091552734375,
+      "peak": 47.0,
+      "changed16": 0.013214111328125,
+      "max_tile_mae": 7.3193359375
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 3.137565104166667,
+    "stripe_evidence": 0.0991683040274018,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 8.354909261067709,
+      "peak": 105.0,
+      "changed16": 0.12763468424479166,
+      "max_tile_mae": 15.390625
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 8.768229166666666,
+    "stripe_evidence": 0.14427587360724467,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.8787434895833334,
+      "peak": 8.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.046875
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.3121744791666661,
+    "stripe_evidence": 0.08393659750428317,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 2.5156046549479165,
+      "peak": 27.0,
+      "changed16": 0.0016072591145833333,
+      "max_tile_mae": 4.408203125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.6280146059782608,
+    "stripe_evidence": 0.09725176502833695,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-6",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 6.970052083333333,
+      "peak": 83.0,
+      "changed16": 0.10838826497395833,
+      "max_tile_mae": 15.4228515625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 1.4128877943840576,
+    "stripe_evidence": 0.15905598321311465,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.30891927083333304,
+    "stripe_evidence": 0.06996950523755793,
+    "exact_reference_route": "accept",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 0.9419962565104166,
+      "peak": 12.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.56640625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.7392012001811592,
+    "stripe_evidence": 0.07019535325107538,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 2.5360209147135415,
+      "peak": 31.0,
+      "changed16": 0.0026041666666666665,
+      "max_tile_mae": 4.314453125
+    },
+    "spatial_status": {
+      "blockiness": "unknown",
+      "stripes": "pass"
+    },
+    "block_excess": 2.7460371376811596,
+    "stripe_evidence": 0.07016283925426561,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 7.852162679036458,
+      "peak": 89.0,
+      "changed16": 0.10887654622395833,
+      "max_tile_mae": 11.0341796875
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 10.072831748188404,
+    "stripe_evidence": 0.06993479126271328,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.8267923990885416,
+      "peak": 8.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.9921875
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.40708503170289845,
+    "stripe_evidence": 0.07361652338361346,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 2.131500244140625,
+      "peak": 29.0,
+      "changed16": 0.0007731119791666666,
+      "max_tile_mae": 3.1259765625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.49707031249999956,
+    "stripe_evidence": 0.08835396819854986,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-9",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 6.083719889322917,
+      "peak": 79.0,
+      "changed16": 0.07030232747395833,
+      "max_tile_mae": 9.849609375
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 1.2694746376811596,
+    "stripe_evidence": 0.08205998023495073,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "original",
+    "reference": {
+      "mae": 0.0,
+      "peak": 0.0,
+      "changed16": 0.0,
+      "max_tile_mae": 0.0
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.4320250166223385,
+    "stripe_evidence": 0.2078560237319014,
+    "exact_reference_route": "accept",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "JPEG90",
+    "reference": {
+      "mae": 1.6772867838541667,
+      "peak": 16.0,
+      "changed16": 1.0172526041666666e-05,
+      "max_tile_mae": 2.90625
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.5758463541666679,
+    "stripe_evidence": 0.20650216019921114,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "JPEG30",
+    "reference": {
+      "mae": 4.992513020833333,
+      "peak": 75.0,
+      "changed16": 0.080657958984375,
+      "max_tile_mae": 12.513671875
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 3.3905683876811583,
+    "stripe_evidence": 0.18816299206730325,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "JPEG5",
+    "reference": {
+      "mae": 11.615163167317709,
+      "peak": 161.0,
+      "changed16": 0.22655232747395834,
+      "max_tile_mae": 24.4326171875
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 8.77945255887681,
+    "stripe_evidence": 0.2251359708287796,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "H264-QP18",
+    "reference": {
+      "mae": 0.8909912109375,
+      "peak": 8.0,
+      "changed16": 0.0,
+      "max_tile_mae": 1.033203125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.4446614583333339,
+    "stripe_evidence": 0.20637988452917358,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "H264-QP32",
+    "reference": {
+      "mae": 2.8920796712239585,
+      "peak": 44.0,
+      "changed16": 0.00653076171875,
+      "max_tile_mae": 5.17578125
+    },
+    "spatial_status": {
+      "blockiness": "pass",
+      "stripes": "pass"
+    },
+    "block_excess": 0.726930480072463,
+    "stripe_evidence": 0.2198656156589253,
+    "exact_reference_route": "review",
+    "reference_explained": []
+  },
+  {
+    "source": "photo-13",
+    "codec": "H264-QP48",
+    "reference": {
+      "mae": 9.816843668619791,
+      "peak": 126.0,
+      "changed16": 0.19919840494791666,
+      "max_tile_mae": 22.4130859375
+    },
+    "spatial_status": {
+      "blockiness": "fail",
+      "stripes": "pass"
+    },
+    "block_excess": 3.5619140624999996,
+    "stripe_evidence": 0.21502260919131452,
+    "exact_reference_route": "flag",
+    "reference_explained": []
+  }
+]

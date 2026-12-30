@@ -1,0 +1,23 @@
+{
+  "cases": 140,
+  "score_max_abs_diff": 0.09999999999999432,
+  "grade_mismatches": 0,
+  "status_mismatches": 0,
+  "reason_mismatches": 0,
+  "repeat_mismatches": 0,
+  "artifact_metric_max_abs_diff": {
+    "stripe_amplitude": 0.0,
+    "stripe_coherence": 0.0,
+    "stripe_periodicity": 4.440892098500626e-16,
+    "stripe_period": 0.0,
+    "stripe_evidence": 1.7763568394002505e-15,
+    "block_ratio": 0.0,
+    "block_excess": 0.0,
+    "block_period": 0.0,
+    "block_evidence": 0.0,
+    "flicker_amplitude": 0.0,
+    "flicker_alternation": 0.0,
+    "flicker_evidence": 0.0
+  },
+  "differences": []
+}

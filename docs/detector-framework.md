@@ -78,7 +78,9 @@ python -m fastframe.lab extract test-manifest.jsonl .local/test.jsonl
 
 ## 4. 原生 C++ / ARM NEON 算子
 
-仅将热点扫描线梯度和累积核移植成原生代码，保留 NumPy/OpenCV 作为默认可读参考实现。C ABI 为 ff_profiles，接收连续的 uint8 灰度扫描线矩阵，输出每个相邻像素差的绝对和、带符号和。ARM 编译时使用 NEON，其他架构使用标量回退；不依赖 OpenCV C++、第三方权重或 Android 权限。动态库来自你自己本地编译的可信源。
+最新版本已提供完整 C++17 检测库和 Android JNI 接口，详见 [完整原生链路与真机验证](android-native.md)。以下为第一阶段扫描线核的实现和历史性能基线。
+
+第一阶段仅将热点扫描线梯度和累积核移植成原生代码，保留 NumPy/OpenCV 作为默认可读参考实现。C ABI 为 ff_profiles，接收连续的 uint8 灰度扫描线矩阵，输出每个相邻像素差的绝对和、带符号和。ARM 编译时使用 NEON，其他架构使用标量回退；不依赖 OpenCV C++、第三方权重或 Android 权限。动态库来自你自己本地编译的可信源。
 
 ```bash
 cmake -S native -B .local/native-build -DCMAKE_BUILD_TYPE=Release
@@ -100,7 +102,7 @@ cmake -S native -B .local/android-build \
 cmake --build .local/android-build
 ```
 
-输出 libfastframe_profiles.so 与 fastframe_profiles_selftest。使用 NDK 的静态 C++ 运行库避免独立 ADB 测试依赖未部署的 libc++_shared.so。CMake 目标已在 Android API 24 真机运行过。暂未移植 FFT、图像采样、颜色转换、IQA 评分、规则搜索及完整 Android JNI/APK 接入。
+输出 libfastframe_profiles.so 与 fastframe_profiles_selftest。使用 NDK 的静态 C++ 运行库避免独立 ADB 测试依赖未部署的 libc++_shared.so。CMake 目标已在 Android API 24 真机运行过。第一阶段尚未移植 FFT、图像采样、颜色转换、IQA 评分和 JNI；现已完成完整原生检测路径。离线规则搜索仍保留在 Python，尚未打包独立 APK。
 
 ## 5. 实测与边界
 
@@ -140,11 +142,11 @@ ARM64、API 24，NDK 23.1.7779620，CMake Release 动态库 5,752 字节，使�
 | 1920 | 81.82 | 81.88 |
 | 3840 | 195.94 | 195.99 |
 
-预热 50 次、各 500 次，含扫描线核运算和输出累积清零；不包含图像解析、采样、FFT、Python 规则或应用开销。旧 Android linker 报告 PIE 标志警告，仍正确执行并以 0 退出。未测 Android 整帧检测吞吐。
+预热 50 次、各 500 次，含扫描线核运算和输出累积清零；不包含图像解析、采样、FFT、Python 规则或应用开销。旧 Android linker 报告 PIE 标志警告，仍正确执行并以 0 退出。这是第一阶段扫描核耗时。完整 Android 整帧延迟已另行记录，见 [android-native.md](android-native.md)。
 
 ## 6. 下一轮
 
 1. 以真实串流和实际摄像头画面建设按来源分组的标签集，含 UI 网格、解码器损坏、真实压缩伪影、光源变化。
 2. 在保证召回/误报与覆盖率后再添加色块、错误宏块、局部行损坏、低频闪烁检测。
-3. 用性能剖析决定 Android 端后续移植；当前只完成扫描核和真实设备自测。
+3. 将已验证的完整 C++/JNI 检测库接入真实应用采集链，测量持续负载、功耗、帧队列和端到端延迟。
 4. 接入层按图像域选择检测器，unknown/含歧义告警才转给下一阶段复核。避免未经业务验证就丢帧。
